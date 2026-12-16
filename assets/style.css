@@ -1,0 +1,84 @@
+/* Archiva — páginas legales. Paleta de la app (claro/oscuro). */
+:root {
+  --bg: #F4F6F9; --card: #FFFFFF; --text: #1B2B24; --muted: #5F7268;
+  --brand: #5BBF8A; --deep: #1F6B4A; --line: #E1E7EE; --mint: #D6F3E3;
+  --indigo: #4F46E5; --coral: #C2410C; --amber: #8A5A00;
+  --hero: linear-gradient(135deg, #124D36 0%, #1F6B4A 50%, #0F6E74 100%);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0E1412; --card: #18211D; --text: #E6F2EB; --muted: #A3B8AC;
+    --brand: #7FD6A5; --deep: #7FD6A5; --line: #2C3833; --mint: #1F4D38;
+    --indigo: #A5A6FF; --coral: #FF9A7A; --amber: #FFB84D;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.65 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--deep); font-weight: 600; }
+.hero {
+  background: var(--hero); color: #fff; padding: 28px 20px 64px;
+  position: relative; overflow: hidden;
+}
+.hero::before, .hero::after {
+  content: ""; position: absolute; border-radius: 50%; filter: blur(8px); opacity: .45;
+}
+.hero::before { width: 260px; height: 260px; right: -80px; top: -110px;
+  background: radial-gradient(#6366F1, transparent 70%); }
+.hero::after { width: 240px; height: 240px; left: -70px; bottom: -130px;
+  background: radial-gradient(#FF7A59, transparent 70%); }
+.wrap { max-width: 760px; margin: 0 auto; position: relative; z-index: 1; }
+.top { display: flex; align-items: center; gap: 12px; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; }
+.brand img { width: 44px; height: 44px; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+.brand span { font-size: 22px; font-weight: 800; letter-spacing: -.3px; }
+.lang {
+  color: #fff; text-decoration: none; font-weight: 700; font-size: 14px;
+  border: 1.5px solid rgba(255,255,255,.55); border-radius: 999px; padding: 8px 16px;
+  min-height: 40px; display: inline-flex; align-items: center;
+}
+.hero h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.15; margin: 34px 0 8px; letter-spacing: -.6px; }
+.hero p { margin: 0; color: #CFEBDC; font-size: 17px; }
+main { max-width: 760px; margin: -40px auto 0; padding: 0 16px 40px; position: relative; z-index: 2; }
+.card {
+  background: var(--card); border-radius: 16px; padding: 22px 22px;
+  border: 1px solid var(--line); margin-bottom: 16px;
+  box-shadow: 0 2px 10px rgba(16, 40, 30, .06);
+}
+.card h2 { font-size: 20px; margin: 0 0 10px; letter-spacing: -.2px; display: flex; gap: 10px; align-items: center; }
+.card h3 { font-size: 16px; margin: 18px 0 4px; }
+.card p, .card ul { margin: 8px 0; }
+.card ul { padding-left: 20px; }
+.card li { margin: 4px 0; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: var(--brand); flex: none; }
+.dot.indigo { background: var(--indigo); } .dot.coral { background: var(--coral); }
+.dot.amber { background: #F5A623; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.pill {
+  background: var(--mint); color: var(--deep); border-radius: 999px;
+  padding: 6px 14px; font-size: 14px; font-weight: 700;
+}
+.muted { color: var(--muted); font-size: 14px; }
+.grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.link-card {
+  display: block; text-decoration: none; color: var(--text); background: var(--card);
+  border: 1px solid var(--line); border-radius: 16px; padding: 18px; min-height: 48px;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.link-card:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(16,40,30,.12); }
+.link-card strong { display: block; font-size: 17px; }
+.link-card span { color: var(--muted); font-size: 14px; font-weight: 500; }
+.button {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px;
+  padding: 0 22px; border-radius: 999px; color: #fff; text-decoration: none; font-weight: 700;
+  background: linear-gradient(90deg, #1B7A52, #0F766E);
+  box-shadow: 0 6px 16px rgba(15, 118, 110, .3);
+}
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: .4px; }
+footer { text-align: center; color: var(--muted); font-size: 14px; padding: 8px 16px 36px; }
+footer a { font-weight: 600; }

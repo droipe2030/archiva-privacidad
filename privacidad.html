@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Archiva</title>
+<meta name="description" content="Tus documentos se quedan en tu teléfono. Aquí explicamos exactamente qué hace la app con tus datos.">
+<meta name="theme-color" content="#124D36">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="privacy.html">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>Archiva</span></a>
+      <a class="lang" href="privacy.html" hreflang="en">English</a>
+    </div>
+    <h1>Política de privacidad</h1>
+    <p>Tus documentos se quedan en tu teléfono. Aquí explicamos exactamente qué hace la app con tus datos.</p>
+    <p class="muted" style="color:#CFEBDC">Última actualización: 16 de diciembre de 2026</p>
+  </div>
+</header>
+<main>
+<section class="card"><h2><span class="dot "></span>En pocas palabras</h2>
+
+<p>Archiva es una bóveda de documentos que funciona <strong>en tu teléfono</strong>. No tiene cuentas,
+no tiene servidores propios, no usa analíticas ni publicidad. El desarrollador <strong>no recibe ni puede ver</strong>
+tus documentos, fotos ni datos.</p>
+<div class="pills"><span class="pill">Sin cuentas</span><span class="pill">Sin servidores</span>
+<span class="pill">Sin anuncios</span><span class="pill">Sin analíticas</span><span class="pill">No vendemos datos</span></div>
+</section>
+<section class="card"><h2><span class="dot indigo"></span>Quién es responsable</h2>
+
+<p>Archiva es desarrollada por <strong>Jose Zuniga</strong> (desarrollador independiente). Para cualquier consulta
+sobre privacidad escribe a <a href="mailto:codezun@gmail.com">codezun@gmail.com</a>.</p>
+<p>Esta política aplica a la app Archiva para Android (paquete <code>com.jzuniga1995.EasyGratuity</code>)
+y a sus futuras versiones para iOS.</p>
+</section>
+<section class="card"><h2><span class="dot "></span>Qué datos guarda la app (solo en tu dispositivo)</h2>
+
+<p>Todo lo que agregas se guarda en el almacenamiento interno de la app, en tu teléfono:</p>
+<ul>
+<li><strong>Documentos:</strong> título, categoría, carpeta, etiquetas, fechas (compra, vencimiento, garantía),
+tienda, monto y moneda, notas y recordatorios.</li>
+<li><strong>Fotos</strong> de facturas, productos, números de serie y comprobantes que escaneas o eliges de tu galería.</li>
+<li><strong>Texto leído de las fotos</strong> (OCR), para autocompletar datos y buscar por contenido.</li>
+<li><strong>Reclamos de garantía</strong>, sus notas y número de caso.</li>
+<li><strong>Gastos del negocio</strong>, sus categorías y fotos de comprobantes.</li>
+<li><strong>Vehículos</strong>, kilometraje y servicios de mantenimiento.</li>
+<li><strong>Perfiles</strong> locales (por ejemplo "Casa" o "Negocio") y tus <strong>ajustes</strong> (idioma, tema, avisos).</li>
+</ul>
+<p>Estos datos <strong>no se envían</strong> al desarrollador ni a terceros. Solo salen del teléfono si tú decides
+respaldarlos en tu Google Drive o compartirlos (ver más abajo).</p>
+</section>
+<section class="card"><h2><span class="dot coral"></span>Seguridad</h2>
+
+<ul>
+<li><strong>PIN:</strong> nunca se guarda tu PIN; solo un resumen criptográfico (PBKDF2-HMAC-SHA256 con sal) en el
+almacén seguro del sistema (Android Keystore).</li>
+<li><strong>Huella o rostro:</strong> lo verifica el sistema operativo. La app solo recibe "aprobado" o "rechazado";
+nunca accede a tus datos biométricos.</li>
+<li><strong>Bóveda:</strong> las fotos de los documentos protegidos se cifran con AES-256-GCM, con una clave guardada
+en el Keystore, y solo se descifran en memoria. La bóveda nunca se incluye en respaldos, exportaciones,
+búsquedas, el widget ni el texto de las notificaciones.</li>
+<li><strong>Ocultar en recientes:</strong> puedes impedir que se vea el contenido de la app en la lista de apps recientes
+y en capturas de pantalla.</li>
+</ul>
+</section>
+<section class="card"><h2><span class="dot indigo"></span>Servicios de Google que usa la app</h2>
+
+<h3>Google Play (compra de Premium)</h3>
+<p>Premium es una compra única procesada por Google Play. El pago lo gestiona Google; la app solo recibe la
+confirmación de que la compra existe y la recuerda en el teléfono. El desarrollador no recibe tus datos de pago.
+Aplica la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+<h3>Google Drive (respaldo, opcional)</h3>
+<p>Si tú lo activas, la app inicia sesión con tu cuenta de Google y pide únicamente el permiso
+<code>drive.appdata</code>: acceso a una <strong>carpeta oculta y exclusiva de Archiva</strong> dentro de tu Drive. La app no
+puede ver tus otros archivos. Los respaldos (documentos, fotos, gastos y vehículos, sin la bóveda) van
+directamente de tu teléfono a <strong>tu</strong> Drive; el desarrollador no tiene acceso. El correo de la cuenta conectada se guarda
+en el teléfono solo para mostrártelo. Puedes desconectar Drive en Ajustes, y borrar los respaldos desde
+Google Drive → Configuración → Administrar apps → Archiva → Borrar datos ocultos de la app.</p>
+<h3>Escáner y lectura de texto (Google ML Kit)</h3>
+<p>El escáner de documentos y la lectura de texto (OCR) usan Google ML Kit y los servicios de Google Play
+<strong>dentro del teléfono</strong>. Tus fotos y el texto leído no se envían a ningún servidor. Como indica Google, ML Kit puede
+enviar a Google información técnica del dispositivo (fabricante, modelo, versión del sistema) y métricas de
+rendimiento y uso de la función, con fines de diagnóstico; esa información no incluye tus fotos ni tus documentos.
+Más información: <a href="https://developers.google.com/ml-kit/android-data-disclosure">divulgación de datos de ML Kit</a>.</p>
+</section>
+<section class="card"><h2><span class="dot "></span>Permisos de Android</h2>
+
+<table>
+<tr><th>Permiso</th><th>Para qué</th></tr>
+<tr><td>Notificaciones</td><td>Avisarte antes de que venza un documento, de servicios del vehículo y del resumen mensual.</td></tr>
+<tr><td>Ejecutar al iniciar</td><td>Volver a programar tus avisos después de reiniciar el teléfono.</td></tr>
+<tr><td>Biometría</td><td>Desbloquear con huella o rostro, si lo activas.</td></tr>
+<tr><td>Internet y estado de red</td><td>Solo para Google Drive (si lo activas) y la compra en Google Play.</td></tr>
+<tr><td>Facturación de Google Play</td><td>Comprar y restaurar Premium.</td></tr>
+<tr><td>Vibración, activación y servicio en primer plano</td><td>Usados por el sistema de notificaciones y recordatorios.</td></tr>
+</table>
+<p class="muted">La app no pide permiso de cámara, ubicación, contactos, micrófono ni almacenamiento general: el escáner,
+la cámara y la galería se abren con los selectores del sistema y solo recibe la foto que tú eliges.</p>
+</section>
+<section class="card"><h2><span class="dot amber"></span>Cuando tú compartes o exportas</h2>
+
+<p>Si eliges compartir fotos, un PDF, un paquete de reclamo, una hoja de cálculo, un ZIP o el reporte de gastos,
+la app crea el archivo en una carpeta temporal y abre el menú de compartir de Android. Tú decides el destino
+(correo, WhatsApp, etc.); a partir de ahí se aplica la política de esa app. Los archivos temporales se borran
+en la siguiente exportación.</p>
+<p>El <strong>widget</strong> de la pantalla de inicio muestra hasta tres documentos próximos a vencer. Si tienes un PIN activo,
+solo muestra la cantidad, sin nombres. Nunca muestra documentos de la bóveda.</p>
+</section>
+<section class="card"><h2><span class="dot coral"></span>Conservación y eliminación</h2>
+
+<ul>
+<li>Tus datos permanecen en tu teléfono hasta que los borras en la app.</li>
+<li>Al <strong>desinstalar</strong> Archiva, Android borra todos sus datos del teléfono.</li>
+<li>Los respaldos en tu Google Drive permanecen en tu cuenta hasta que los borres (ver arriba).</li>
+<li>Como no hay cuentas ni servidores, el desarrollador no guarda ninguna copia que borrar.
+Detalles en <a href="eliminar-datos.html">Eliminar datos</a>.</li>
+</ul>
+</section>
+<section class="card"><h2><span class="dot "></span>Niños</h2>
+
+<p>Archiva no está dirigida a menores de 13 años y no recopila datos de nadie, incluidos menores.</p>
+</section>
+<section class="card"><h2><span class="dot indigo"></span>Cambios en esta política</h2>
+
+<p>Si esta política cambia, se publicará aquí con una nueva fecha de actualización. Si un cambio afecta cómo
+se tratan tus datos, también se avisará en la app.</p>
+</section>
+<section class="card"><h2><span class="dot "></span>Contacto</h2>
+
+<p>Preguntas o solicitudes sobre privacidad: <a href="mailto:codezun@gmail.com">codezun@gmail.com</a> · Jose Zuniga.</p>
+</section>
+
+</main>
+<footer>
+  <p><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos</a> · <a href="eliminar-datos.html">Eliminar datos</a> · <a href="contacto.html">Contacto</a></p>
+  <p>Archiva · Desarrollado por Jose Zuniga · <a href="mailto:codezun@gmail.com">codezun@gmail.com</a></p>
+</footer>
+</body>
+</html>
