@@ -5,7 +5,8 @@ Play Console → Contenido de la app → **Seguridad de los datos**. Basado en l
 
 ## 1. Recopilación y uso compartido
 - **¿Tu app recopila o comparte alguno de los tipos de datos del usuario requeridos?** → **Sí**
-  (por los SDK de Google: ML Kit envía diagnósticos y, si el usuario activa el respaldo, los datos viajan a su Google Drive).
+  (por los SDK de Google: AdMob en la versión gratis, ML Kit envía diagnósticos y, si el usuario activa el respaldo,
+  los datos viajan a su Google Drive).
 - **¿Todos los datos del usuario que recopila tu app se encriptan en tránsito?** → **Sí** (HTTPS).
 - **¿Proporcionas una forma para que los usuarios soliciten que se borren sus datos?** → **Sí**
   (se borran en la app, desinstalando, o en Google Drive; ver `eliminar-datos.html`).
@@ -21,16 +22,24 @@ Play Console → Contenido de la app → **Seguridad de los datos**. Basado en l
 | **Fotos y videos → Fotos** | Sí | No | Sí (opcional) | Funcionalidad de la app | Fotos de documentos en el respaldo de Google Drive que el usuario activa. |
 | **Archivos y documentos → Archivos y documentos** | Sí | No | Sí (opcional) | Funcionalidad de la app | Respaldo (JSON/ZIP) en el Drive del usuario. |
 | **Información personal → Dirección de correo electrónico** | Sí | No | Sí (opcional) | Funcionalidad de la app | Correo de la cuenta de Google al conectar Drive (se muestra en la app). |
-| **Información y rendimiento de la app → Diagnóstico** | Sí | No | No | Análisis (diagnóstico del SDK) | Google ML Kit envía datos técnicos del dispositivo y métricas de la función. |
+| **Información y rendimiento de la app → Diagnóstico** | Sí | Sí | No | Análisis; Publicidad o marketing | Google ML Kit y AdMob envían datos técnicos del dispositivo y métricas. |
+| **Información y rendimiento de la app → Registros de fallos** | Sí | Sí | No | Análisis; Publicidad o marketing | SDK de AdMob (versión gratis). |
+| **ID del dispositivo u otros IDs → ID del dispositivo u otros IDs** | Sí | Sí | No | Publicidad o marketing; Análisis; Prevención de fraudes, seguridad y cumplimiento | ID de publicidad e identificadores que usa AdMob (versión gratis). |
+| **Ubicación → Ubicación aproximada** | Sí | Sí | No | Publicidad o marketing; Análisis; Prevención de fraudes | AdMob estima la ubicación por la IP (versión gratis). |
+| **Actividad en la app → Interacciones con la app** | Sí | Sí | No | Publicidad o marketing; Análisis; Prevención de fraudes | Interacciones con los anuncios (AdMob, versión gratis). |
+
+> AdMob: los "Sí" de **Compartido** siguen la guía de Google para el SDK de anuncios
+> (https://developers.google.com/admob/android/privacy/play-data-disclosure). Revisarla al publicar: Google la
+> actualiza y manda sobre esta tabla. Con Premium AdMob no se inicia, pero Play pide declarar lo que la app puede
+> recopilar, así que se marca como no opcional.
 
 Para cada uno: **¿Se procesan de forma efímera?** → No (Drive guarda el respaldo), excepto Diagnóstico → No lo
 sabemos con certeza; dejar en "No".
 
-**No declarar:** ubicación, contactos, mensajes, audio, calendario, salud, información financiera (Google Play
-procesa el pago; la app no recibe datos de pago), historial web, ID de publicidad, identificadores del dispositivo
-para fines propios.
+**No declarar:** ubicación precisa, contactos, mensajes, audio, calendario, salud, información financiera (Google Play
+procesa el pago; la app no recibe datos de pago), historial web.
 
-### ¿Por qué "no compartido"?
+### ¿Por qué Fotos, Archivos y Correo son "no compartido"?
 Google indica que transferir datos a un proveedor de servicios que actúa en nombre del desarrollador, o por
 acción explícita del usuario (el usuario activa el respaldo en su propio Drive), **no** se considera "compartir".
 
@@ -44,7 +53,9 @@ acción explícita del usuario (el usuario activa el respaldo en su propio Drive
 - Ayuda de Play sobre Seguridad de los datos: https://support.google.com/googleplay/android-developer/answer/10787469
 
 ## Otras secciones de "Contenido de la app"
-- **Anuncios:** No contiene anuncios.
+- **Anuncios:** **Sí, contiene anuncios** (banner de AdMob en la versión gratis).
+- **ID de publicidad:** Sí, la app usa el ID de publicidad (lo declara el SDK de AdMob con el permiso `AD_ID`);
+  propósito: Publicidad o marketing (y Análisis / Prevención de fraudes).
 - **Acceso a la app:** Todas las funciones están disponibles sin restricciones (no hay inicio de sesión).
   Si se activa un PIN de prueba, no hace falta indicarlo.
 - **Público objetivo:** 18+ (o 13+); no dirigida a niños.

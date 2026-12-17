@@ -5,8 +5,8 @@ import sys
 OUT = sys.argv[1]
 EMAIL = 'codezun@gmail.com'
 DEV = 'Jose Zuniga'
-DATE_ES = '16 de diciembre de 2026'
-DATE_EN = 'December 16, 2026'
+DATE_ES = '17 de diciembre de 2026'
+DATE_EN = 'December 17, 2026'
 
 L = {
     'es': dict(
@@ -76,10 +76,13 @@ def card(title, html, dot=''):
 privacy_es = ''.join([
     card('En pocas palabras', '''
 <p>Archiva es una bóveda de documentos que funciona <strong>en tu teléfono</strong>. No tiene cuentas,
-no tiene servidores propios, no usa analíticas ni publicidad. El desarrollador <strong>no recibe ni puede ver</strong>
+no tiene servidores propios y no usa analíticas. El desarrollador <strong>no recibe ni puede ver</strong>
 tus documentos, fotos ni datos.</p>
+<p>La <strong>versión gratuita</strong> muestra un anuncio pequeño (banner) de Google AdMob en las pantallas principales.
+<strong>Premium</strong> lo quita y, con Premium, el sistema de anuncios ni siquiera se inicia. Los anuncios nunca ven tus
+documentos ni tus fotos (detalles abajo).</p>
 <div class="pills"><span class="pill">Sin cuentas</span><span class="pill">Sin servidores</span>
-<span class="pill">Sin anuncios</span><span class="pill">Sin analíticas</span><span class="pill">No vendemos datos</span></div>'''),
+<span class="pill">Sin analíticas</span><span class="pill">Premium sin anuncios</span><span class="pill">No vendemos datos</span></div>'''),
     card('Quién es responsable', f'''
 <p>Archiva es desarrollada por <strong>{DEV}</strong> (desarrollador independiente). Para cualquier consulta
 sobre privacidad escribe a <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
@@ -116,6 +119,19 @@ y en capturas de pantalla.</li>
 <p>Premium es una compra única procesada por Google Play. El pago lo gestiona Google; la app solo recibe la
 confirmación de que la compra existe y la recuerda en el teléfono. El desarrollador no recibe tus datos de pago.
 Aplica la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+<h3>Google AdMob (anuncios de la versión gratuita)</h3>
+<p>En la versión gratuita, la app muestra un banner de Google AdMob encima de la barra inferior de las pantallas
+principales (Inicio, Documentos, Escanear y Ajustes). Nunca aparece dentro de un documento, en los formularios,
+en la bóveda ni en la pantalla de PIN. Para mostrar y medir los anuncios y evitar fraudes, el SDK de AdMob puede
+recopilar y enviar a Google: el <strong>ID de publicidad</strong> del dispositivo y otros identificadores, la dirección IP (de la que
+se puede estimar una <strong>ubicación aproximada</strong>), datos técnicos del dispositivo y de la app, e interacciones con los
+anuncios. AdMob <strong>no</strong> tiene acceso a tus documentos, fotos, textos ni gastos.</p>
+<p>Si vives en el Espacio Económico Europeo, el Reino Unido o Suiza (u otro lugar donde la ley lo exija), la app te
+pide tu consentimiento con el formulario de Google antes de cargar anuncios, y puedes cambiar tu elección en
+Ajustes → <em>Privacidad de los anuncios</em>. En cualquier lugar puedes restablecer o borrar tu ID de publicidad, o pedir
+anuncios no personalizados, en los ajustes de Google de tu teléfono. Con <strong>Premium</strong> no se cargan anuncios ni se
+inicia AdMob. Más información:
+<a href="https://policies.google.com/technologies/partner-sites">cómo usa Google la información de las apps que usan sus servicios</a>.</p>
 <h3>Google Drive (respaldo, opcional)</h3>
 <p>Si tú lo activas, la app inicia sesión con tu cuenta de Google y pide únicamente el permiso
 <code>drive.appdata</code>: acceso a una <strong>carpeta oculta y exclusiva de Archiva</strong> dentro de tu Drive. La app no
@@ -135,7 +151,8 @@ Más información: <a href="https://developers.google.com/ml-kit/android-data-di
 <tr><td>Notificaciones</td><td>Avisarte antes de que venza un documento, de servicios del vehículo y del resumen mensual.</td></tr>
 <tr><td>Ejecutar al iniciar</td><td>Volver a programar tus avisos después de reiniciar el teléfono.</td></tr>
 <tr><td>Biometría</td><td>Desbloquear con huella o rostro, si lo activas.</td></tr>
-<tr><td>Internet y estado de red</td><td>Solo para Google Drive (si lo activas) y la compra en Google Play.</td></tr>
+<tr><td>Internet y estado de red</td><td>Para Google Drive (si lo activas), la compra en Google Play y los anuncios de la versión gratuita.</td></tr>
+<tr><td>ID de publicidad</td><td>Lo usa Google AdMob para los anuncios de la versión gratuita (ver arriba).</td></tr>
 <tr><td>Facturación de Google Play</td><td>Comprar y restaurar Premium.</td></tr>
 <tr><td>Vibración, activación y servicio en primer plano</td><td>Usados por el sistema de notificaciones y recordatorios.</td></tr>
 </table>
@@ -155,9 +172,13 @@ solo muestra la cantidad, sin nombres. Nunca muestra documentos de la bóveda.</
 <li>Los respaldos en tu Google Drive permanecen en tu cuenta hasta que los borres (ver arriba).</li>
 <li>Como no hay cuentas ni servidores, el desarrollador no guarda ninguna copia que borrar.
 Detalles en <a href="eliminar-datos.html">Eliminar datos</a>.</li>
+<li>Los datos que recopila Google AdMob para los anuncios los conserva Google según su
+<a href="https://policies.google.com/privacy">política de privacidad</a>; puedes restablecer tu ID de publicidad en los
+ajustes de Google del teléfono.</li>
 </ul>''', 'coral'),
     card('Niños', '''
-<p>Archiva no está dirigida a menores de 13 años y no recopila datos de nadie, incluidos menores.</p>'''),
+<p>Archiva no está dirigida a menores de 13 años y el desarrollador no recopila a sabiendas datos de menores.
+Los anuncios de la versión gratuita los sirve Google AdMob (ver arriba).</p>'''),
     card('Cambios en esta política', '''
 <p>Si esta política cambia, se publicará aquí con una nueva fecha de actualización. Si un cambio afecta cómo
 se tratan tus datos, también se avisará en la app.</p>''', 'indigo'),
@@ -169,9 +190,11 @@ se tratan tus datos, también se avisará en la app.</p>''', 'indigo'),
 privacy_en = ''.join([
     card('In short', '''
 <p>Archiva is a document vault that works <strong>on your phone</strong>. It has no accounts, no servers of its own, no
-analytics and no ads. The developer <strong>does not receive and cannot see</strong> your documents, photos or data.</p>
+analytics. The developer <strong>does not receive and cannot see</strong> your documents, photos or data.</p>
+<p>The <strong>free version</strong> shows a small Google AdMob banner ad on the main screens. <strong>Premium</strong> removes it and,
+with Premium, the ad system does not even start. Ads never see your documents or photos (details below).</p>
 <div class="pills"><span class="pill">No accounts</span><span class="pill">No servers</span>
-<span class="pill">No ads</span><span class="pill">No analytics</span><span class="pill">We don't sell data</span></div>'''),
+<span class="pill">No analytics</span><span class="pill">Premium without ads</span><span class="pill">We don't sell data</span></div>'''),
     card('Who is responsible', f'''
 <p>Archiva is developed by <strong>{DEV}</strong> (independent developer). For any privacy question, write to
 <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
@@ -206,6 +229,17 @@ only decrypted in memory. The vault is never included in backups, exports, searc
 <p>Premium is a one-time purchase processed by Google Play. Google handles the payment; the app only receives
 confirmation that the purchase exists and remembers it on the phone. The developer does not receive your payment
 details. The <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies.</p>
+<h3>Google AdMob (ads in the free version)</h3>
+<p>In the free version, the app shows a Google AdMob banner above the bottom bar of the main screens (Home, Documents,
+Scan and Settings). It never appears inside a document, in forms, in the vault or on the PIN screen. To show and
+measure ads and prevent fraud, the AdMob SDK may collect and send to Google: the device's <strong>advertising ID</strong> and other
+identifiers, the IP address (from which an <strong>approximate location</strong> may be estimated), technical device and app data,
+and interactions with the ads. AdMob has <strong>no</strong> access to your documents, photos, text or expenses.</p>
+<p>If you live in the European Economic Area, the UK or Switzerland (or anywhere the law requires it), the app asks for
+your consent with Google's form before loading ads, and you can change your choice in Settings → <em>Ad privacy</em>.
+Anywhere, you can reset or delete your advertising ID, or ask for non-personalized ads, in your phone's Google
+settings. With <strong>Premium</strong> no ads are loaded and AdMob is not started. More information:
+<a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 <h3>Google Drive (backup, optional)</h3>
 <p>If you turn it on, the app signs in with your Google account and requests only the <code>drive.appdata</code> permission:
 access to a <strong>hidden folder that only Archiva can use</strong> inside your Drive. The app cannot see your other files.
@@ -225,7 +259,8 @@ diagnostics; this information does not include your photos or documents. More in
 <tr><td>Notifications</td><td>Remind you before a document expires, of vehicle services and of the monthly summary.</td></tr>
 <tr><td>Run at startup</td><td>Reschedule your reminders after the phone restarts.</td></tr>
 <tr><td>Biometrics</td><td>Unlock with fingerprint or face, if you turn it on.</td></tr>
-<tr><td>Internet and network state</td><td>Only for Google Drive (if you turn it on) and the Google Play purchase.</td></tr>
+<tr><td>Internet and network state</td><td>For Google Drive (if you turn it on), the Google Play purchase and the free version's ads.</td></tr>
+<tr><td>Advertising ID</td><td>Used by Google AdMob for the free version's ads (see above).</td></tr>
 <tr><td>Google Play billing</td><td>Buy and restore Premium.</td></tr>
 <tr><td>Vibration, wake lock and foreground service</td><td>Used by the notification and reminder system.</td></tr>
 </table>
@@ -244,9 +279,12 @@ count, without names. It never shows vault documents.</p>''', 'amber'),
 <li>Backups in your Google Drive stay in your account until you delete them (see above).</li>
 <li>Since there are no accounts or servers, the developer keeps no copy to delete.
 Details in <a href="delete-data.html">Delete data</a>.</li>
+<li>Data collected by Google AdMob for ads is kept by Google under its
+<a href="https://policies.google.com/privacy">privacy policy</a>; you can reset your advertising ID in your phone's Google settings.</li>
 </ul>''', 'coral'),
     card('Children', '''
-<p>Archiva is not directed to children under 13 and does not collect data from anyone, including children.</p>'''),
+<p>Archiva is not directed to children under 13 and the developer does not knowingly collect data from children.
+The free version's ads are served by Google AdMob (see above).</p>'''),
     card('Changes to this policy', '''
 <p>If this policy changes, it will be published here with a new update date. If a change affects how your data is
 handled, it will also be announced in the app.</p>''', 'indigo'),
@@ -349,6 +387,10 @@ Esto elimina documentos, fotos, ajustes y la bóveda de forma permanente.</p>'''
 <li>Para quitarle el acceso a tu cuenta: <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>
 → Archiva → Eliminar todas las conexiones.</li>
 </ol>''', 'amber'),
+    card('Datos de los anuncios', '''
+<p>Los datos de los anuncios de la versión gratuita los recopila Google AdMob, no el desarrollador. Puedes restablecer o
+borrar tu ID de publicidad en los ajustes de Google del teléfono (Ajustes → Google → Anuncios). Si la app te pidió
+consentimiento, puedes cambiarlo en Ajustes → <em>Privacidad de los anuncios</em>. Con Premium no se cargan anuncios.</p>''', 'indigo'),
     card('Compras', '''
 <p>El registro de la compra de Premium lo guarda Google Play en tu cuenta de Google, no el desarrollador.
 Puedes consultarlo en Google Play → Pagos y suscripciones → Presupuesto e historial.</p>'''),
@@ -377,6 +419,10 @@ Options → <strong>Delete hidden app data</strong>.</li>
 <li>To remove its access to your account: <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>
 → Archiva → Delete all connections.</li>
 </ol>''', 'amber'),
+    card('Ad data', '''
+<p>Data for the free version's ads is collected by Google AdMob, not by the developer. You can reset or delete your
+advertising ID in your phone's Google settings (Settings → Google → Ads). If the app asked for your consent, you can
+change it in Settings → <em>Ad privacy</em>. With Premium no ads are loaded.</p>''', 'indigo'),
     card('Purchases', '''
 <p>The record of your Premium purchase is kept by Google Play in your Google account, not by the developer. You can see
 it in Google Play → Payments &amp; subscriptions → Budget &amp; history.</p>'''),
@@ -431,11 +477,11 @@ def home(lang):
         f'<a class="link-card" href="{h}"><strong>{t}</strong><span>{d}</span></a>' for h, t, d in links) + '</div>'
     intro = card('Archiva', (
         '<p>Bóveda de documentos importantes que escanea tus facturas, garantías, seguros, licencias, pasaportes '
-        'y contratos, y te avisa antes de que venzan. Todo se guarda en tu teléfono: sin cuentas, sin anuncios, '
-        'sin analíticas.</p>' if es else
+        'y contratos, y te avisa antes de que venzan. Todo se guarda en tu teléfono: sin cuentas ni '
+        'analíticas. La versión gratuita muestra un anuncio pequeño que Premium quita.</p>' if es else
         '<p>A vault for important documents that scans your receipts, warranties, insurance, licenses, passports '
-        'and contracts, and reminds you before they expire. Everything stays on your phone: no accounts, no ads, '
-        'no analytics.</p>'))
+        'and contracts, and reminds you before they expire. Everything stays on your phone: no accounts, '
+        'no analytics. The free version shows a small ad that Premium removes.</p>'))
     return intro + grid
 
 
