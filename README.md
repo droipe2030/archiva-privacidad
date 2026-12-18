@@ -32,5 +32,5 @@ Las respuestas para el formulario **Seguridad de los datos** están en [`DATA_SA
 
 ## Editar
 Los HTML se generan con `python3 tool/build_site.py .` (textos dentro del script). Estilos en
-`assets/style.css` (paleta de la app, claro/oscuro automático) y logo en `assets/logo.svg`.
+`assets/style.css` (paleta de la app, claro/oscuro automático) y logo en `assets/logo.png`.
 Al cambiar algo importante, actualizar la fecha `DATE_ES`/`DATE_EN` del script.

@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy · Archiva</title>
 <meta name="description" content="Your documents stay on your phone. Here is exactly what the app does with your data.">
-<meta name="theme-color" content="#124D36">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#043A11">
+<link rel="icon" href="assets/logo.png" type="image/png">
 <link rel="alternate" hreflang="es" href="privacidad.html">
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -14,23 +14,25 @@
 <header class="hero">
   <div class="wrap">
     <div class="top">
-      <a class="brand" href="index-en.html"><img src="assets/logo.svg" alt=""><span>Archiva</span></a>
+      <a class="brand" href="index-en.html"><img src="assets/logo.png" alt=""><span>Archiva</span></a>
       <a class="lang" href="privacidad.html" hreflang="es">Español</a>
     </div>
     <h1>Privacy policy</h1>
     <p>Your documents stay on your phone. Here is exactly what the app does with your data.</p>
-    <p class="muted" style="color:#CFEBDC">Last updated: December 17, 2026</p>
+    <p class="muted" style="color:#CFEBDC">Last updated: December 18, 2026</p>
   </div>
 </header>
 <main>
 <section class="card"><h2><span class="dot "></span>In short</h2>
 
-<p>Archiva is a document vault that works <strong>on your phone</strong>. It has no accounts, no servers of its own, no
-analytics. The developer <strong>does not receive and cannot see</strong> your documents, photos or data.</p>
-<p>The <strong>free version</strong> shows a small Google AdMob banner ad on the main screens. <strong>Premium</strong> removes it and,
-with Premium, the ad system does not even start. Ads never see your documents or photos (details below).</p>
+<p>Archiva is a document scanner that reminds you before things expire: passports, licenses, insurance, contracts,
+receipts and warranties. It works <strong>on your phone</strong>: no accounts, no servers of its own, no analytics. The developer
+<strong>does not receive and cannot see</strong> your documents, photos or data.</p>
+<p>Every feature is <strong>free</strong>. The free version shows Google AdMob ads: a small banner on the main screens and, now and
+then, a full-screen ad at a natural break (after saving or exporting). With the one-time <strong>"Remove ads"</strong> purchase none
+are shown and the ad system does not even start. Ads never see your documents or photos (details below).</p>
 <div class="pills"><span class="pill">No accounts</span><span class="pill">No servers</span>
-<span class="pill">No analytics</span><span class="pill">Premium without ads</span><span class="pill">We don't sell data</span></div>
+<span class="pill">No analytics</span><span class="pill">Everything free</span><span class="pill">We don't sell data</span></div>
 </section>
 <section class="card"><h2><span class="dot indigo"></span>Who is responsible</h2>
 
@@ -43,83 +45,80 @@ iOS versions.</p>
 
 <p>Everything you add is stored in the app's private storage on your phone:</p>
 <ul>
-<li><strong>Documents:</strong> title, category, folder, tags, dates (purchase, expiry, warranty), store, amount and currency,
-notes and reminders.</li>
-<li><strong>Photos</strong> of receipts, products, serial numbers and expense receipts that you scan or pick from your gallery.</li>
-<li><strong>Text read from photos</strong> (OCR), to fill in fields and search by content.</li>
-<li><strong>Warranty claims</strong>, their notes and case number.</li>
-<li><strong>Business expenses</strong>, their categories and receipt photos.</li>
-<li><strong>Vehicles</strong>, odometer readings and maintenance services.</li>
-<li>Local <strong>profiles</strong> (for example "Home" or "Business") and your <strong>settings</strong> (language, theme, reminders).</li>
+<li><strong>Documents:</strong> name, category, folder, tags, dates (document, expiry, warranty), store or issuer, amount and
+currency if you type them, notes, reminders and whether it renews every year.</li>
+<li><strong>Scanned pages</strong> or photos you pick from your gallery (receipts, ID cards, passports, contracts, products).</li>
+<li><strong>Text read from the pages</strong> (OCR), to fill in fields and search by content.</li>
+<li><strong>Your signature</strong>, if you draw one to sign a page: it is kept as an image on the phone for next time.</li>
+<li><strong>Warranty claims</strong>, their message, follow-up notes and case number.</li>
+<li>Local <strong>profiles</strong> (for example "Home" or "Business") and your <strong>settings</strong> (language, theme).</li>
 </ul>
 <p>This data is <strong>not sent</strong> to the developer or to third parties. It only leaves the phone if you choose to back it
 up to your Google Drive or to share it (see below).</p>
 </section>
-<section class="card"><h2><span class="dot coral"></span>Security</h2>
+<section class="card"><h2><span class="dot coral"></span>How it is protected on the phone</h2>
 
 <ul>
-<li><strong>PIN:</strong> your PIN is never stored; only a cryptographic digest (salted PBKDF2-HMAC-SHA256) in the system's
-secure store (Android Keystore).</li>
-<li><strong>Fingerprint or face:</strong> verified by the operating system. The app only receives "approved" or "denied" and never
-accesses your biometric data.</li>
-<li><strong>Vault:</strong> photos of protected documents are encrypted with AES-256-GCM using a key kept in the Keystore, and are
-only decrypted in memory. The vault is never included in backups, exports, search, the widget or notification texts.</li>
-<li><strong>Hide in recents:</strong> you can prevent the app's content from showing in the recent apps list and in screenshots.</li>
+<li>The data lives in the app's private folder: other apps cannot read it.</li>
+<li>Android's automatic backup to Google's cloud is <strong>turned off</strong> for Archiva; there is only a backup if you make one
+(Google Drive or a ZIP file).</li>
+<li>Files you prepare for sharing are created in a temporary folder and deleted on the next export.</li>
 </ul>
 </section>
 <section class="card"><h2><span class="dot indigo"></span>Google services the app uses</h2>
 
-<h3>Google Play (Premium purchase)</h3>
-<p>Premium is a one-time purchase processed by Google Play. Google handles the payment; the app only receives
+<h3>Google Play ("Remove ads")</h3>
+<p>"Remove ads" is a one-time purchase processed by Google Play. Google handles the payment; the app only receives
 confirmation that the purchase exists and remembers it on the phone. The developer does not receive your payment
 details. The <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies.</p>
 <h3>Google AdMob (ads in the free version)</h3>
 <p>In the free version, the app shows a Google AdMob banner above the bottom bar of the main screens (Home, Documents,
-Scan and Settings). It never appears inside a document, in forms, in the vault or on the PIN screen. To show and
-measure ads and prevent fraud, the AdMob SDK may collect and send to Google: the device's <strong>advertising ID</strong> and other
-identifiers, the IP address (from which an <strong>approximate location</strong> may be estimated), technical device and app data,
-and interactions with the ads. AdMob has <strong>no</strong> access to your documents, photos, text or expenses.</p>
+Scan and Settings) and, now and then, a full-screen ad at a natural break: after saving a document or after exporting,
+sharing or printing it (at most one every two breaks and never two within a few minutes). It never appears before
+scanning, inside a document or in forms. To show and measure ads and prevent fraud, the AdMob SDK may collect and send
+to Google: the device's <strong>advertising ID</strong> and other identifiers, the IP address (from which an
+<strong>approximate location</strong> may be estimated), technical device and app data, and interactions with the ads. AdMob has
+<strong>no</strong> access to your documents, pages, text or signature.</p>
 <p>If you live in the European Economic Area, the UK or Switzerland (or anywhere the law requires it), the app asks for
-your consent with Google's form before loading ads, and you can change your choice in Settings → <em>Ad privacy</em>.
-Anywhere, you can reset or delete your advertising ID, or ask for non-personalized ads, in your phone's Google
-settings. With <strong>Premium</strong> no ads are loaded and AdMob is not started. More information:
+your consent with Google's form before loading ads, and you can change your choice in Settings → Privacy →
+<em>Ad privacy</em>. Anywhere, you can reset or delete your advertising ID, or ask for non-personalized ads, in your phone's
+Google settings. With <strong>"Remove ads"</strong> no ads are loaded and AdMob is not started. More information:
 <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 <h3>Google Drive (backup, optional)</h3>
 <p>If you turn it on, the app signs in with your Google account and requests only the <code>drive.appdata</code> permission:
 access to a <strong>hidden folder that only Archiva can use</strong> inside your Drive. The app cannot see your other files.
-Backups (documents, photos, expenses and vehicles, never the vault) go straight from your phone to <strong>your</strong> Drive;
-the developer has no access. The connected account's email is stored on the phone only to show it to you. You can
-disconnect Drive in Settings, and delete backups in Google Drive → Settings → Manage apps → Archiva → Delete hidden
-app data.</p>
+Backups (your documents with their pages and data) go straight from your phone to <strong>your</strong> Drive; the developer has
+no access. The connected account's email is stored on the phone only to show it to you. You can disconnect Drive in
+Settings, and delete backups in Google Drive → Settings → Manage apps → Archiva → Delete hidden app data.</p>
 <h3>Scanner and text recognition (Google ML Kit)</h3>
-<p>The document scanner and text recognition (OCR) use Google ML Kit and Google Play services <strong>on the phone</strong>.
-Your photos and the recognized text are not sent to any server. As Google states, ML Kit may send Google technical
-device information (manufacturer, model, OS version) and performance and usage metrics of the feature for
-diagnostics; this information does not include your photos or documents. More information:
+<p>The document scanner (edges, cropping and image cleanup) and text recognition (OCR) use Google ML Kit and Google Play
+services <strong>on the phone</strong>. Your pages and the recognized text are not sent to any server. As Google states, ML Kit may
+send Google technical device information (manufacturer, model, OS version) and performance and usage metrics of the
+feature for diagnostics; this information does not include your photos or documents. More information:
 <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</p>
 </section>
 <section class="card"><h2><span class="dot "></span>Android permissions</h2>
 
 <table>
 <tr><th>Permission</th><th>Why</th></tr>
-<tr><td>Notifications</td><td>Remind you before a document expires, of vehicle services and of the monthly summary.</td></tr>
+<tr><td>Notifications</td><td>Remind you before a document or a warranty expires.</td></tr>
 <tr><td>Run at startup</td><td>Reschedule your reminders after the phone restarts.</td></tr>
-<tr><td>Biometrics</td><td>Unlock with fingerprint or face, if you turn it on.</td></tr>
 <tr><td>Internet and network state</td><td>For Google Drive (if you turn it on), the Google Play purchase and the free version's ads.</td></tr>
-<tr><td>Advertising ID</td><td>Used by Google AdMob for the free version's ads (see above).</td></tr>
-<tr><td>Google Play billing</td><td>Buy and restore Premium.</td></tr>
+<tr><td>Advertising ID and Android ad APIs</td><td>Used by Google AdMob for the free version's ads (see above).</td></tr>
+<tr><td>Google Play billing</td><td>Buy and restore "Remove ads".</td></tr>
 <tr><td>Vibration, wake lock and foreground service</td><td>Used by the notification and reminder system.</td></tr>
 </table>
-<p class="muted">The app does not request camera, location, contacts, microphone or general storage permissions: the scanner,
-camera and gallery open through the system pickers and the app only receives the photo you choose.</p>
+<p class="muted">The app does not request camera, location, contacts, microphone, fingerprint or general storage permissions:
+the scanner, camera and gallery open through the system pickers and the app only receives the pages you choose.</p>
 </section>
-<section class="card"><h2><span class="dot amber"></span>When you share or export</h2>
+<section class="card"><h2><span class="dot amber"></span>When you share, export or print</h2>
 
-<p>If you choose to share photos, a PDF, a claim package, a spreadsheet, a ZIP file or the expense report, the app
+<p>If you choose to export a PDF, share the pages as JPG, or send a claim package, a spreadsheet or a ZIP file, the app
 creates the file in a temporary folder and opens Android's share menu. You choose the destination (email, WhatsApp,
-etc.); from then on, that app's policy applies. Temporary files are deleted on the next export.</p>
-<p>The <strong>home screen widget</strong> shows up to three documents that expire soon. With a PIN turned on, it only shows the
-count, without names. It never shows vault documents.</p>
+etc.); from then on, that app's policy applies. When you <strong>print</strong>, the document goes to the Android print service you
+choose.</p>
+<p>The <strong>home screen widget</strong>, if you add it, shows the names of up to three documents that expire soon. Anyone who sees
+your home screen can read them; you can remove the widget at any time.</p>
 </section>
 <section class="card"><h2><span class="dot coral"></span>Retention and deletion</h2>
 

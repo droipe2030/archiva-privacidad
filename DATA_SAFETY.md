@@ -12,7 +12,7 @@ Play Console → Contenido de la app → **Seguridad de los datos**. Basado en l
   (se borran en la app, desinstalando, o en Google Drive; ver `eliminar-datos.html`).
 - **Cuentas:** la app **no** permite crear cuentas. "Acceder con Google" solo se usa para Drive.
 
-> Nota: lo que se procesa **solo en el teléfono** (documentos, fotos, OCR, PIN, biometría) **no** cuenta como
+> Nota: lo que se procesa **solo en el teléfono** (documentos, páginas, OCR, firma) **no** cuenta como
 > "recopilado" según Google, porque no sale del dispositivo.
 
 ## 2. Tipos de datos a declarar
@@ -30,7 +30,7 @@ Play Console → Contenido de la app → **Seguridad de los datos**. Basado en l
 
 > AdMob: los "Sí" de **Compartido** siguen la guía de Google para el SDK de anuncios
 > (https://developers.google.com/admob/android/privacy/play-data-disclosure). Revisarla al publicar: Google la
-> actualiza y manda sobre esta tabla. Con Premium AdMob no se inicia, pero Play pide declarar lo que la app puede
+> actualiza y manda sobre esta tabla. Con "Quitar anuncios" AdMob no se inicia, pero Play pide declarar lo que la app puede
 > recopilar, así que se marca como no opcional.
 
 Para cada uno: **¿Se procesan de forma efímera?** → No (Drive guarda el respaldo), excepto Diagnóstico → No lo
@@ -53,14 +53,15 @@ acción explícita del usuario (el usuario activa el respaldo en su propio Drive
 - Ayuda de Play sobre Seguridad de los datos: https://support.google.com/googleplay/android-developer/answer/10787469
 
 ## Otras secciones de "Contenido de la app"
-- **Anuncios:** **Sí, contiene anuncios** (banner de AdMob en la versión gratis).
+- **Anuncios:** **Sí, contiene anuncios** (banner y pantalla completa de AdMob en la versión gratis;
+  la compra única "Quitar anuncios" los quita).
 - **ID de publicidad:** Sí, la app usa el ID de publicidad (lo declara el SDK de AdMob con el permiso `AD_ID`);
   propósito: Publicidad o marketing (y Análisis / Prevención de fraudes).
-- **Acceso a la app:** Todas las funciones están disponibles sin restricciones (no hay inicio de sesión).
-  Si se activa un PIN de prueba, no hace falta indicarlo.
+- **Acceso a la app:** Todas las funciones están disponibles sin restricciones (no hay inicio de sesión
+  ni PIN).
 - **Público objetivo:** 18+ (o 13+); no dirigida a niños.
 - **Clasificación de contenido:** categoría "Utilidad, productividad, comunicación u otro"; todas las respuestas "No".
-- **App financiera:** No (es organización de documentos/gastos, no ofrece servicios financieros).
+- **App financiera:** No (es un escáner y organizador de documentos, no ofrece servicios financieros).
 - **App de salud:** No.
 - **Permiso de alarmas exactas / servicio en primer plano:** la app no usa alarmas exactas; si Play pregunta por el
   tipo de servicio en primer plano, revisar el manifiesto combinado (lo declaran plugins, no la app).
