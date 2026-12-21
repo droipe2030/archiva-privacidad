@@ -12,3 +12,6 @@ Sitio estático (GitHub Pages) con privacidad, términos, eliminar datos y conta
 - Contacto: codezun@gmail.com · Desarrollador: Jose Zuniga.
 - Paleta y logo = los de la app (`assets/style.css`, `assets/logo.png`).
 - Commits directos a `main`.
+- `app-ads.txt` de AdMob NO va aquí (AdMob solo mira la raíz del dominio): está en el repo
+  `droipe2030/droipe2030.github.io`, cuyo `index.html` redirige a este sitio. No mover estas páginas a la raíz:
+  la app y Play Console enlazan a `/archiva-privacidad/...`.
